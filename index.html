@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriGuide - Smart Farming for Everyone</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-seedling"></i>
+                <span>AgriGuide</span>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="crop-guide.html" class="nav-link">Crop Guide</a>
+                <a href="calendar.html" class="nav-link">Calendar</a>
+                <a href="pests.html" class="nav-link">Pest Control</a>
+            </div>
+            <div class="language-toggle">
+                <button id="langToggle" class="lang-btn">
+                    <i class="fas fa-globe"></i>
+                    <span id="langText">हिंदी</span>
+                </button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title" data-en="Smart Farming for Everyone" data-hi="सभी के लिए स्मार्ट खेती">
+                    Smart Farming for Everyone
+                </h1>
+                <p class="hero-subtitle" data-en="Learn sustainable farming practices with easy-to-follow guides and tips" data-hi="आसान-से-अनुसरण करने योग्य गाइड और टिप्स के साथ स्थायी खेती प्रथाओं को सीखें">
+                    Learn sustainable farming practices with easy-to-follow guides and tips
+                </p>
+                <div class="hero-buttons">
+                    <a href="crop-guide.html" class="btn btn-primary" data-en="Explore Crops" data-hi="फसलें देखें">
+                        <i class="fas fa-leaf"></i>
+                        Explore Crops
+                    </a>
+                    <a href="calendar.html" class="btn btn-secondary" data-en="Farming Calendar" data-hi="खेती कैलेंडर">
+                        <i class="fas fa-calendar-alt"></i>
+                        Farming Calendar
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-illustration">
+                    <i class="fas fa-seedling"></i>
+                    <i class="fas fa-tractor"></i>
+                    <i class="fas fa-sun"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daily Tip Section -->
+    <section class="daily-tip">
+        <div class="container">
+            <div class="tip-card">
+                <div class="tip-header">
+                    <i class="fas fa-lightbulb"></i>
+                    <h2 data-en="Tip of the Day" data-hi="आज का टिप">Tip of the Day</h2>
+                </div>
+                <div class="tip-content">
+                    <p id="dailyTip" data-en="Loading tip..." data-hi="टिप लोड हो रहा है...">Loading tip...</p>
+                </div>
+                <button id="newTipBtn" class="btn btn-small" data-en="New Tip" data-hi="नया टिप">
+                    <i class="fas fa-sync-alt"></i>
+                    New Tip
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title" data-en="What We Offer" data-hi="हम क्या प्रदान करते हैं">What We Offer</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3 data-en="Crop Guides" data-hi="फसल गाइड">Crop Guides</h3>
+                    <p data-en="Learn about different crops, soil requirements, and care tips" data-hi="विभिन्न फसलों, मिट्टी की आवश्यकताओं और देखभाल टिप्स के बारे में जानें">Learn about different crops, soil requirements, and care tips</p>
+                    <a href="crop-guide.html" class="feature-link" data-en="Learn More" data-hi="और जानें">Learn More</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3 data-en="Farming Calendar" data-hi="खेती कैलेंडर">Farming Calendar</h3>
+                    <p data-en="Monthly planner for planting, harvesting, and crop care" data-hi="बुवाई, कटाई और फसल देखभाल के लिए मासिक योजनाकार">Monthly planner for planting, harvesting, and crop care</p>
+                    <a href="calendar.html" class="feature-link" data-en="View Calendar" data-hi="कैलेंडर देखें">View Calendar</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bug"></i>
+                    </div>
+                    <h3 data-en="Pest Control" data-hi="कीट नियंत्रण">Pest Control</h3>
+                    <p data-en="Natural solutions for common pests and plant diseases" data-hi="सामान्य कीटों और पौधों की बीमारियों के लिए प्राकृतिक समाधान">Natural solutions for common pests and plant diseases</p>
+                    <a href="pests.html" class="feature-link" data-en="Learn Solutions" data-hi="समाधान जानें">Learn Solutions</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 data-en="Sustainable Tips" data-hi="स्थायी टिप्स">Sustainable Tips</h3>
+                    <p data-en="Eco-friendly farming practices for better yields" data-hi="बेहतर उपज के लिए पर्यावरण-अनुकूल खेती प्रथाएं">Eco-friendly farming practices for better yields</p>
+                    <a href="#daily-tip" class="feature-link" data-en="Get Tips" data-hi="टिप्स प्राप्त करें">Get Tips</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 data-en="AgriGuide" data-hi="एग्रीगाइड">AgriGuide</h3>
+                    <p data-en="Empowering farmers with sustainable knowledge" data-hi="किसानों को स्थायी ज्ञान से सशक्त बनाना">Empowering farmers with sustainable knowledge</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Quick Links" data-hi="त्वरित लिंक">Quick Links</h4>
+                    <ul>
+                        <li><a href="crop-guide.html" data-en="Crop Guide" data-hi="फसल गाइड">Crop Guide</a></li>
+                        <li><a href="calendar.html" data-en="Calendar" data-hi="कैलेंडर">Calendar</a></li>
+                        <li><a href="pests.html" data-en="Pest Control" data-hi="कीट नियंत्रण">Pest Control</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Contact" data-hi="संपर्क">Contact</h4>
+                    <p data-en="For support and suggestions" data-hi="समर्थन और सुझावों के लिए">For support and suggestions</p>
+                    <p>📧 info@agriguide.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-en="© 2024 AgriGuide. All rights reserved." data-hi="© 2024 एग्रीगाइड। सर्वाधिकार सुरक्षित।">© 2024 AgriGuide. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/tips.js"></script>
+    <script src="js/language.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html> 

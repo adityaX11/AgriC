@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crop Guide - AgriGuide</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-seedling"></i>
+                <span>AgriGuide</span>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="crop-guide.html" class="nav-link active">Crop Guide</a>
+                <a href="calendar.html" class="nav-link">Calendar</a>
+                <a href="pests.html" class="nav-link">Pest Control</a>
+            </div>
+            <div class="language-toggle">
+                <button id="langToggle" class="lang-btn">
+                    <i class="fas fa-globe"></i>
+                    <span id="langText">हिंदी</span>
+                </button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 data-en="Crop Guide" data-hi="फसल गाइड">Crop Guide</h1>
+            <p data-en="Learn about different crops and their sustainable farming practices" data-hi="विभिन्न फसलों और उनकी स्थायी खेती प्रथाओं के बारे में जानें">Learn about different crops and their sustainable farming practices</p>
+        </div>
+    </section>
+
+    <!-- Crop Selection -->
+    <section class="crop-selection">
+        <div class="container">
+            <div class="crop-grid" id="cropGrid">
+                <!-- Crops will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Crop Details Modal -->
+    <div class="modal" id="cropModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Crop Details</h2>
+                <button class="modal-close" id="modalClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="crop-details">
+                    <div class="detail-section">
+                        <h3 data-en="Soil Requirements" data-hi="मिट्टी की आवश्यकताएं">Soil Requirements</h3>
+                        <p id="soilInfo">Select a crop to view soil requirements</p>
+                    </div>
+                    <div class="detail-section">
+                        <h3 data-en="Watering Schedule" data-hi="पानी देने का कार्यक्रम">Watering Schedule</h3>
+                        <p id="waterInfo">Select a crop to view watering schedule</p>
+                    </div>
+                    <div class="detail-section">
+                        <h3 data-en="Natural Pest Control" data-hi="प्राकृतिक कीट नियंत्रण">Natural Pest Control</h3>
+                        <p id="pestInfo">Select a crop to view pest control methods</p>
+                    </div>
+                    <div class="detail-section">
+                        <h3 data-en="Organic Fertilizer Tips" data-hi="जैविक उर्वरक टिप्स">Organic Fertilizer Tips</h3>
+                        <p id="fertilizerInfo">Select a crop to view fertilizer tips</p>
+                    </div>
+                    <div class="detail-section">
+                        <h3 data-en="Growing Tips" data-hi="बढ़ने के टिप्स">Growing Tips</h3>
+                        <p id="tipsInfo">Select a crop to view growing tips</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 data-en="AgriGuide" data-hi="एग्रीगाइड">AgriGuide</h3>
+                    <p data-en="Empowering farmers with sustainable knowledge" data-hi="किसानों को स्थायी ज्ञान से सशक्त बनाना">Empowering farmers with sustainable knowledge</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Quick Links" data-hi="त्वरित लिंक">Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html" data-en="Home" data-hi="होम">Home</a></li>
+                        <li><a href="calendar.html" data-en="Calendar" data-hi="कैलेंडर">Calendar</a></li>
+                        <li><a href="pests.html" data-en="Pest Control" data-hi="कीट नियंत्रण">Pest Control</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Contact" data-hi="संपर्क">Contact</h4>
+                    <p data-en="For support and suggestions" data-hi="समर्थन और सुझावों के लिए">For support and suggestions</p>
+                    <p>📧 info@agriguide.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-en="© 2024 AgriGuide. All rights reserved." data-hi="© 2024 एग्रीगाइड। सर्वाधिकार सुरक्षित।">© 2024 AgriGuide. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/crops.js"></script>
+    <script src="js/language.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html> 

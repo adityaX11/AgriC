@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pest Control - AgriGuide</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-seedling"></i>
+                <span>AgriGuide</span>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="crop-guide.html" class="nav-link">Crop Guide</a>
+                <a href="calendar.html" class="nav-link">Calendar</a>
+                <a href="pests.html" class="nav-link active">Pest Control</a>
+            </div>
+            <div class="language-toggle">
+                <button id="langToggle" class="lang-btn">
+                    <i class="fas fa-globe"></i>
+                    <span id="langText">हिंदी</span>
+                </button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 data-en="Natural Pest Control" data-hi="प्राकृतिक कीट नियंत्रण">Natural Pest Control</h1>
+            <p data-en="Identify common pests and learn organic solutions" data-hi="सामान्य कीटों की पहचान करें और जैविक समाधान सीखें">Identify common pests and learn organic solutions</p>
+        </div>
+    </section>
+
+    <!-- Pest Gallery -->
+    <section class="pest-gallery">
+        <div class="container">
+            <div class="pest-grid" id="pestGrid">
+                <!-- Pests will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Pest Details Modal -->
+    <div class="modal" id="pestModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="pestModalTitle">Pest Details</h2>
+                <button class="modal-close" id="pestModalClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="pest-details">
+                    <div class="pest-image">
+                        <i id="pestIcon" class="fas fa-bug"></i>
+                    </div>
+                    <div class="pest-info">
+                        <h3 id="pestName">Pest Name</h3>
+                        <p id="pestDescription">Pest description will appear here</p>
+                        <div class="solution-section">
+                            <h4 data-en="Natural Solutions" data-hi="प्राकृतिक समाधान">Natural Solutions</h4>
+                            <ul id="pestSolutions">
+                                <!-- Solutions will be populated by JavaScript -->
+                            </ul>
+                        </div>
+                        <div class="prevention-section">
+                            <h4 data-en="Prevention Tips" data-hi="रोकथाम टिप्स">Prevention Tips</h4>
+                            <ul id="preventionTips">
+                                <!-- Prevention tips will be populated by JavaScript -->
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Natural Solutions Section -->
+    <section class="natural-solutions">
+        <div class="container">
+            <h2 data-en="Common Natural Solutions" data-hi="सामान्य प्राकृतिक समाधान">Common Natural Solutions</h2>
+            <div class="solutions-grid">
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 data-en="Neem Oil Spray" data-hi="नीम तेल स्प्रे">Neem Oil Spray</h3>
+                    <p data-en="Mix neem oil with water and spray on affected plants" data-hi="नीम तेल को पानी में मिलाकर प्रभावित पौधों पर स्प्रे करें">Mix neem oil with water and spray on affected plants</p>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="fas fa-garlic"></i>
+                    </div>
+                    <h3 data-en="Garlic Spray" data-hi="लहसुन स्प्रे">Garlic Spray</h3>
+                    <p data-en="Crush garlic cloves and mix with water for natural pest control" data-hi="लहसुन की कलियों को कुचलकर पानी में मिलाएं">Crush garlic cloves and mix with water for natural pest control</p>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3 data-en="Marigold Companion" data-hi="गेंदा साथी">Marigold Companion</h3>
+                    <p data-en="Plant marigolds near crops to repel pests naturally" data-hi="कीटों को प्राकृतिक रूप से दूर रखने के लिए फसलों के पास गेंदे लगाएं">Plant marigolds near crops to repel pests naturally</p>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="fas fa-hand-holding-water"></i>
+                    </div>
+                    <h3 data-en="Soap Solution" data-hi="साबुन का घोल">Soap Solution</h3>
+                    <p data-en="Mix mild soap with water to control soft-bodied insects" data-hi="नरम शरीर वाले कीटों को नियंत्रित करने के लिए हल्का साबुन पानी में मिलाएं">Mix mild soap with water to control soft-bodied insects</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 data-en="AgriGuide" data-hi="एग्रीगाइड">AgriGuide</h3>
+                    <p data-en="Empowering farmers with sustainable knowledge" data-hi="किसानों को स्थायी ज्ञान से सशक्त बनाना">Empowering farmers with sustainable knowledge</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Quick Links" data-hi="त्वरित लिंक">Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html" data-en="Home" data-hi="होम">Home</a></li>
+                        <li><a href="crop-guide.html" data-en="Crop Guide" data-hi="फसल गाइड">Crop Guide</a></li>
+                        <li><a href="calendar.html" data-en="Calendar" data-hi="कैलेंडर">Calendar</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Contact" data-hi="संपर्क">Contact</h4>
+                    <p data-en="For support and suggestions" data-hi="समर्थन और सुझावों के लिए">For support and suggestions</p>
+                    <p>📧 info@agriguide.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-en="© 2024 AgriGuide. All rights reserved." data-hi="© 2024 एग्रीगाइड। सर्वाधिकार सुरक्षित।">© 2024 AgriGuide. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/pests.js"></script>
+    <script src="js/language.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

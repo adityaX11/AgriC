@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farming Calendar - AgriGuide</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-seedling"></i>
+                <span>AgriGuide</span>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="crop-guide.html" class="nav-link">Crop Guide</a>
+                <a href="calendar.html" class="nav-link active">Calendar</a>
+                <a href="pests.html" class="nav-link">Pest Control</a>
+            </div>
+            <div class="language-toggle">
+                <button id="langToggle" class="lang-btn">
+                    <i class="fas fa-globe"></i>
+                    <span id="langText">हिंदी</span>
+                </button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 data-en="Farming Calendar" data-hi="खेती कैलेंडर">Farming Calendar</h1>
+            <p data-en="Plan your farming activities throughout the year" data-hi="पूरे वर्ष अपनी खेती की गतिविधियों की योजना बनाएं">Plan your farming activities throughout the year</p>
+        </div>
+    </section>
+
+    <!-- Calendar Controls -->
+    <section class="calendar-controls">
+        <div class="container">
+            <div class="month-selector">
+                <label for="monthSelect" data-en="Select Month:" data-hi="महीना चुनें:">Select Month:</label>
+                <select id="monthSelect" class="month-dropdown">
+                    <option value="1" data-en="January" data-hi="जनवरी">January</option>
+                    <option value="2" data-en="February" data-hi="फरवरी">February</option>
+                    <option value="3" data-en="March" data-hi="मार्च">March</option>
+                    <option value="4" data-en="April" data-hi="अप्रैल">April</option>
+                    <option value="5" data-en="May" data-hi="मई">May</option>
+                    <option value="6" data-en="June" data-hi="जून">June</option>
+                    <option value="7" data-en="July" data-hi="जुलाई">July</option>
+                    <option value="8" data-en="August" data-hi="अगस्त">August</option>
+                    <option value="9" data-en="September" data-hi="सितंबर">September</option>
+                    <option value="10" data-en="October" data-hi="अक्टूबर">October</option>
+                    <option value="11" data-en="November" data-hi="नवंबर">November</option>
+                    <option value="12" data-en="December" data-hi="दिसंबर">December</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calendar Content -->
+    <section class="calendar-content">
+        <div class="container">
+            <div class="calendar-grid">
+                <div class="calendar-section">
+                    <h2 id="monthTitle" data-en="January" data-hi="जनवरी">January</h2>
+                    <div class="calendar-activities">
+                        <div class="activity-category">
+                            <h3 data-en="Planting" data-hi="बुवाई">Planting</h3>
+                            <ul id="plantingList">
+                                <!-- Will be populated by JavaScript -->
+                            </ul>
+                        </div>
+                        <div class="activity-category">
+                            <h3 data-en="Harvesting" data-hi="कटाई">Harvesting</h3>
+                            <ul id="harvestingList">
+                                <!-- Will be populated by JavaScript -->
+                            </ul>
+                        </div>
+                        <div class="activity-category">
+                            <h3 data-en="Care & Maintenance" data-hi="देखभाल और रखरखाव">Care & Maintenance</h3>
+                            <ul id="careList">
+                                <!-- Will be populated by JavaScript -->
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="calendar-tips">
+                    <h3 data-en="Monthly Tips" data-hi="मासिक टिप्स">Monthly Tips</h3>
+                    <div class="tip-cards" id="monthlyTips">
+                        <!-- Will be populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 data-en="AgriGuide" data-hi="एग्रीगाइड">AgriGuide</h3>
+                    <p data-en="Empowering farmers with sustainable knowledge" data-hi="किसानों को स्थायी ज्ञान से सशक्त बनाना">Empowering farmers with sustainable knowledge</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Quick Links" data-hi="त्वरित लिंक">Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html" data-en="Home" data-hi="होम">Home</a></li>
+                        <li><a href="crop-guide.html" data-en="Crop Guide" data-hi="फसल गाइड">Crop Guide</a></li>
+                        <li><a href="pests.html" data-en="Pest Control" data-hi="कीट नियंत्रण">Pest Control</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Contact" data-hi="संपर्क">Contact</h4>
+                    <p data-en="For support and suggestions" data-hi="समर्थन और सुझावों के लिए">For support and suggestions</p>
+                    <p>📧 info@agriguide.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-en="© 2024 AgriGuide. All rights reserved." data-hi="© 2024 एग्रीगाइड। सर्वाधिकार सुरक्षित।">© 2024 AgriGuide. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/calendar.js"></script>
+    <script src="js/language.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html> 
